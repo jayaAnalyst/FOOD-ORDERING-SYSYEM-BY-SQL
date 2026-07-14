@@ -1,0 +1,5 @@
+"peyment_id","order_id","amount","payment_method"
+1,1,35.50,"Credit Card"
+2,2,22.00,"Cash"
+3,3,15.75,"PAYPAL"
+4,5,18.00,"Credit Card"
